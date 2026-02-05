@@ -1,0 +1,77 @@
+
+
+@media only screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    nav section {
+        margin-bottom: 10px;
+        justify-content: center;
+    }
+
+    form {
+        margin-left: 0;
+        width: 100%;
+        justify-content: center;
+    }
+
+    form input {
+        width: 50%;
+    }
+
+    #mic, .bell {
+        margin-left: 10px;
+    }
+
+    nav #user {
+        padding-right: 10px;
+    }
+
+    aside {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 10px;
+        box-shadow: none;
+    }
+
+    aside:hover {
+        overflow-y: visible;
+    }
+
+    .menu-item-1, .menu-item-2, .menu-item-3, .menu-item-4, .menu-item-5 {
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        width: 100vw;
+        margin-left: 0;
+        padding-top: 10px;
+        height: auto;
+    }
+
+    .video-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .stats {
+        margin-left: 0;
+        text-align: left;
+    }
+}
+
+
+
+
+
+
